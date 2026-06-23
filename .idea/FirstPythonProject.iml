@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<module type="PYTHON_MODULE" version="4">
+  <component name="NewModuleRootManager">
+    <content url="file://$MODULE_DIR$">
+      <excludeFolder url="file://$MODULE_DIR$/.venv" />
+      <excludeFolder url="file://$MODULE_DIR$/D_3_venv_pipe_api/.venv" />
+      <excludeFolder url="file://$MODULE_DIR$/D_5_scikit_learn_simple_model/.venv" />
+    </content>
+    <orderEntry type="jdk" jdkName="Python 3.14 (FirstPythonProject)" jdkType="Python SDK" />
+    <orderEntry type="sourceFolder" forTests="false" />
+  </component>
+</module>
